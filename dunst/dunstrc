@@ -1,0 +1,31 @@
+[global]
+monitor = 1
+frame_width = 3
+frame_color = "#ADC7AB"
+separator_color= frame
+highlight = "#74c7ec"
+background = "#6AA6EA"
+foreground = "#6AA6EA"
+corner_radius = 5
+progress_bar_corner_radius = 5
+corners = top-left,bottom
+progress_bar_corners = top-left,bottom-right
+offset = (15, 25)
+gap_size = 5
+format = "<b>󰁕 %a</b>\n%s\n<i>%b</i>"
+
+
+[urgency_low]
+foreground = "#e5eaf6"
+frame_color = "#100d11"
+default_icon = "~/.config/dunst/icons/bell-badge-low.svg"
+
+[urgency_normal]
+foreground = "#e5eaf6"
+frame_color = "#100d11"
+default_icon = "~/.config/dunst/icons/bell-badge.svg"
+
+[urgency_critical]
+foreground = "#ADC7AB"
+frame_color = "#100d11"
+default_icon = "~/.config/dunst/icons/alert-decagram.svg"
