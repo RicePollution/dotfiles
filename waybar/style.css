@@ -1,0 +1,141 @@
+@import "colors/colors.css";
+
+* {
+    border: none;
+    border-radius: 0px;
+    font-family:
+        "Noto Sans", "Adwaita Mono", "Noto Sans Mono",
+        "JetBrainsMono Nerd Font Propo";
+    font-weight: bold;
+    font-size: 16px;
+    min-height: 0;
+    margin: 0px;
+    padding: 0px;
+}
+
+tooltip {
+    background-color: @fg;
+    border-radius: 10px;
+    color: @bg;
+    border: 0;
+}
+
+tooltip label {
+    color: @bg;
+}
+
+window#waybar {
+    background: @bg;
+    color: @fg;
+}
+
+.modules-left,
+.modules-center,
+.modules-right {
+    background: transparent;
+}
+
+/* ── Workspaces ── */
+#workspaces {
+    padding: 0px 8px;
+}
+
+#workspaces button {
+    padding: 0px 6px;
+    background: transparent;
+    font-size: 22px;
+    color: @fg;
+    border-radius: 8px;
+    transition: all 150ms ease-in-out;
+}
+
+#workspaces button.active {
+    min-width: 36px;
+    background: #3D4F6A;
+    color: @fg;
+    border-radius: 8px;
+}
+
+#workspaces button:hover {
+    background: #3D4F6A;
+    border-radius: 8px;
+}
+
+/* ── Shared module style ── */
+#clock,
+#pulseaudio,
+#network,
+#battery,
+#backlight,
+#mpris {
+    padding: 0 8px;
+}
+
+#bluetooth {
+    padding: 0 4px 0 8px;
+}
+
+#custom-mullvad {
+    padding: 0 8px 0 4px;
+}
+
+#custom-power {
+    padding: 0px 12px;
+    color: @fg;
+    background: transparent;
+    font-size: 16px;
+    padding-right: 16px;
+}
+
+/* ── Individual tweaks ── */
+#battery {
+    font-size: 15px;
+}
+
+#pulseaudio {
+    font-size: 15px;
+}
+
+#workspaces {
+    padding: 0px 4px;
+    padding-left: 8px;
+}
+
+#workspaces button {
+    padding: 0px 8px;
+    font-size: 20px;
+}
+
+#bluetooth.connected {
+    color: #7598C5;
+}
+
+#bluetooth.disabled,
+#bluetooth.off {
+    opacity: 0.4;
+}
+
+#custom-mullvad.connected {
+    color: #7598C5;
+}
+
+#custom-mullvad.disconnected {
+    opacity: 0.4;
+}
+
+#mpris {
+    font-size: 14px;
+}
+#custom-dwt {
+    padding: 0 8px;
+}
+
+#custom-dwt.disabled {
+    opacity: 0.4;
+}
+
+#custom-launcher {
+    padding: 0 8px 0 14px;
+    font-size: 18px;
+    color: @fg;
+}
